@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 
 import "./Navbar.css";
 
@@ -9,13 +9,13 @@ export default function Navbar() {
             <div className="nav-logo">Item Game</div>
             <ul className="nav-links">
                 <li>
-                    <Link to="/">Home</Link>
+                    <NavLink to="/">Home</NavLink>
                 </li>
                 <li>
-                    <Link to="/create-character">Create Character</Link>
+                    <NavLink to="/create-character">Create Character</NavLink>
                 </li>
                 <li>
-                    <Link to="/select-character">Select Character</Link>
+                    <NavLink to="/select-character">Select Character</NavLink>
                 </li>
             </ul>
         </nav>
