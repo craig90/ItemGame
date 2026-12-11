@@ -152,19 +152,19 @@ public class ItemManager {
      */
     public boolean canEquipItem(EquipmentSlot slot, Item item) {
         
+        // delete Item slot is a special case
+        if (slot == EquipmentSlot.DELETE_ITEM) {
+            if (this.deleteItemID == null) {
+                return true;
+            }
+            return false;
+        }
+
         // rings are a special case
         if (item.getItemType() == ItemType.RING) {
             
             if (slot == EquipmentSlot.RING_LEFT || slot == EquipmentSlot.RING_RIGHT) {
                 return !equippedItems.containsKey(slot);    
-            }
-            return false;
-        }
-
-        // delete Item slot is a special case
-        if (slot == EquipmentSlot.DELETE_ITEM) {
-            if (this.deleteItemID == null) {
-                return true;
             }
             return false;
         }
