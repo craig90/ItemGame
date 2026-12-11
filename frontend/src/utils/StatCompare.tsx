@@ -69,13 +69,13 @@ export function statCompare(equippedItems: Partial<Record<SlotType, string>>,
     if (compareStat.value < stat.value) {
         return (
         <span className="positive-hover-stat">
-            &nbsp;+({stat.value - compareStat.value})
+            &nbsp;(+{stat.value - compareStat.value})
         </span>
         );
     } else if (compareStat.value > stat.value) {
         return (
         <span className="negative-hover-stat">
-             &nbsp;-({compareStat.value - stat.value})
+             &nbsp;(-{compareStat.value - stat.value})
         </span>
         );
     }

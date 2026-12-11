@@ -19,13 +19,42 @@
   border-radius: 6px;
   grid-row: 1;
   grid-column: 1;
-  background: rgba(144, 138, 138, 0.6);
+  background: rgba(58, 54, 54, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #f2eeee;
+  font-size: 1.05rem;
+  font-weight: 500;
 }
 
 .stat-row {
   display: flex;
   justify-content: space-between;
   margin-bottom: 6px;
+}
+
+.stat-row--name {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.stat-row--cold {
+  color: #6cb8ff;
+}
+
+.stat-row--fire {
+  color: #ff7366;
+}
+
+.stat-row--lightning {
+  color: #ffd94a;
+}
+
+.stat-row--magic {
+  color: #c792ff;
+}
+
+.stat-row--poison {
+  color: #6fdc6f;
 }
 
 

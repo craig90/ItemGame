@@ -1,16 +1,13 @@
-import { useState } from 'react';
 import { Link } from "react-router-dom";
 
 import "./Navbar.css";
 
 export default function Navbar() {
 
-    const [isOpen, setIsOpen] = useState(false);
-
     return (
         <nav className="navbar">
             <div className="nav-logo">Item Game</div>
-            <ul className={`nav-links ${isOpen ? "open" : ""}`}>
+            <ul className="nav-links">
                 <li>
                     <Link to="/">Home</Link>
                 </li>

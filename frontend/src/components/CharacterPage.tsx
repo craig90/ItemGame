@@ -311,17 +311,17 @@ export function CharacterPage() {
             <div className="character-page">
                 <div className="character-layout">
                     <div className="character-stats">
-                        <div className="stat-row">{character.name}</div>
+                        <div className="stat-row stat-row--name">{character.name}</div>
                         <div className="stat-row">Level: {character.level}</div>
                         <div className="stat-row">Experience: {character.experience}</div>
                         <div className="stat-row">Damage: {character.damage}</div>
                         <div className="stat-row">Health: {character.health}</div>
                         <div className="stat-row">Defense: {character.defence}</div>
-                        <div className="stat-row">Cold Resistence: {character.coldResistance}</div>
-                        <div className="stat-row">Fire Resistence: {character.fireResistance}</div>
-                        <div className="stat-row">Lightning Resistence: {character.lightningResistance}</div>
-                        <div className="stat-row">Magic Resistence: {character.magicResistance}</div>
-                        <div className="stat-row">Poison Resistence: {character.poisonResistance}</div>
+                        <div className="stat-row stat-row--cold">Cold Resistance: {character.coldResistance}</div>
+                        <div className="stat-row stat-row--fire">Fire Resistance: {character.fireResistance}</div>
+                        <div className="stat-row stat-row--lightning">Lightning Resistance: {character.lightningResistance}</div>
+                        <div className="stat-row stat-row--magic">Magic Resistance: {character.magicResistance}</div>
+                        <div className="stat-row stat-row--poison">Poison Resistance: {character.poisonResistance}</div>
                     </div>
                     
                     <div>
