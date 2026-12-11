@@ -132,6 +132,7 @@
 }
 
 .drag-preview {
+  object-fit: contain;
   position: fixed;
   pointer-events: none;
   z-index: 999;
