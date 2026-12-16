@@ -118,32 +118,32 @@ public class CharacterSaver {
         }
 
         // this is the old save method that was used before using JSON
-        saveToTextFile(character);
+        // saveToTextFile(character);
 
         return true;
     }
 
-    private boolean saveToTextFile(Character character) {
+    // private boolean saveToTextFile(Character character) {
         
-        try {
-            this.fileWrite.openFile(getTextFileName(character));
+    //     try {
+    //         this.fileWrite.openFile(getTextFileName(character));
 
-            // follow the ordre Charcter Name, Level, Experience
-            this.fileWrite.writeLine(FileKeywords.CHARACTER_NAME + LINE_SEPARATOR + character.getName());
-            this.fileWrite.writeLine(CharacterStatNames.LEVEL.getType() + LINE_SEPARATOR + character.getLevel());
-            this.fileWrite.writeLine(CharacterStatNames.EXPERIENCE.getType() + LINE_SEPARATOR + character.getExperience());
+    //         // follow the ordre Charcter Name, Level, Experience
+    //         this.fileWrite.writeLine(FileKeywords.CHARACTER_NAME + LINE_SEPARATOR + character.getName());
+    //         this.fileWrite.writeLine(CharacterStatNames.LEVEL.getType() + LINE_SEPARATOR + character.getLevel());
+    //         this.fileWrite.writeLine(CharacterStatNames.EXPERIENCE.getType() + LINE_SEPARATOR + character.getExperience());
 
-            saveEquippedItems(character);
-            saveInventoryItems(character);
+    //         saveEquippedItems(character);
+    //         saveInventoryItems(character);
                 
-            this.fileWrite.closeFile();
-        } catch (IOException e) {
-            System.err.println(e.getMessage());
-            return false;
-        }
+    //         this.fileWrite.closeFile();
+    //     } catch (IOException e) {
+    //         System.err.println(e.getMessage());
+    //         return false;
+    //     }
 
-        return true;
+    //     return true;
 
-    }
+    // }
 
 }

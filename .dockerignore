@@ -1,0 +1,6 @@
+.git
+frontend
+**/build
+**/bin
+**/.gradle
+desktop/CharacterFiles
